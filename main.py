@@ -2,7 +2,8 @@
 
 Writes the wordless picture in entry_art.jpg to /output/entry.png. The judge
 reads the image type from its first bytes, so a JPEG under that name is fine.
-Standard library only (Python 3.13).
+Standard library only (Python 3.13). Set MAKEFUN_OUTPUT_DIR to write
+somewhere other than /output when running outside the grader.
 """
 
 import os

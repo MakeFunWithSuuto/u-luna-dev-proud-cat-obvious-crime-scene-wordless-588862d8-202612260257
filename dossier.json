@@ -1,0 +1,19 @@
+{
+  "title": "Saint of the Flowerpot",
+  "competition": "u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8",
+  "entrypoint": "main.py",
+  "runtime": "python3.13 (stdlib only, -P -s)",
+  "output": {
+    "path": "/output/entry.png",
+    "format": "jpeg",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 331234
+  },
+  "judged_on": "One picture, compared two at a time: the scene, the joke at a glance, staging, the cat's expression, craft and charm.",
+  "scene_summary": "A tuxedo cat sits bolt upright in a golden sunbeam, chin up, eyes half closed, a single green leaf on its head. Beside it a cracked terracotta flowerpot lies on its side with soil, shards and an uprooted flowering plant. Three muddy paw prints lead from the spill to the cat's one dirty paw. No lettering.",
+  "layout": {
+    "entry_art.jpg": "the picture, made with an image model and reframed",
+    "main.py": "checks the JPEG's size and writes it to /output/entry.png"
+  }
+}
